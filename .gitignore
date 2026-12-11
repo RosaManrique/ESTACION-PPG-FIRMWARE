@@ -1,0 +1,18 @@
+# Arduino / PlatformIO
+.vscode/
+.idea/
+.cache/
+build/
+.pio/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+# Sistema operativo
+.DS_Store
+Thumbs.db
+# Temporales
+*.tmp
+*.log
